@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gh-repo-pulse — GitHub API Repository Inspector</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>gh-repo-pulse</h1>
+    <p>Inspect any public GitHub repository using the GitHub REST API.</p>
+  </header>
+  <main class="container">
+    <form id="repo-form" class="search-form">
+      <input id="repo-input" type="text" placeholder="owner/repo (e.g. cli/cli)" required />
+      <button type="submit">Inspect</button>
+    </form>
+    <div id="presets" class="presets"></div>
+    <div id="rate-limit" class="rate-limit"></div>
+    <div id="status" class="status"></div>
+    <section id="results" class="results hidden"></section>
+  </main>
+  <footer class="footer">
+    Powered by the <a href="https://docs.github.com/en/rest" target="_blank" rel="noopener">GitHub REST API</a> · Built by AHMED-itsme
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
